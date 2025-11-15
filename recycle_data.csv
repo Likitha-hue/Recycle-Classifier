@@ -1,0 +1,8 @@
+weight,size,material_density,label
+12,5,0.8,recyclable
+20,8,0.3,non_recyclable
+5,2,0.7,recyclable
+28,10,0.2,non_recyclable
+11,4,0.9,recyclable
+25,9,0.1,non_recyclable
+
